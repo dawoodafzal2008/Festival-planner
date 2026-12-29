@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body { background:#fafaf7; color:#17301f; font-family:system-ui,sans-serif; }
+input,select,textarea { width:100%; border:1px solid #cbd8cd; border-radius:8px; padding:8px; background:white; }
+.card { background:white; border:1px solid #e1e9e2; border-radius:16px; padding:16px; }
+.btn { background:#1f5c38; color:white; border-radius:8px; padding:8px 14px; }
+.rbc-today { background:#e3f4e6; }
+.rbc-toolbar { gap:8px; }
+input,select,textarea,.btn { min-height:44px; font-size:16px; }
+.cal { height:560px; }
+@media (max-width:640px) {
+  .cal { height:480px; padding:8px; }
+  .rbc-toolbar { flex-direction:column; }
+  .rbc-toolbar button { padding:10px 14px; }
+}
