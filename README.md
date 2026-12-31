@@ -2,8 +2,7 @@
 
 A responsive web app to plan festivals, check the weather and set reminders.
 
-**Live demo:** https://your-app.vercel.app
-
+**Live demo:** https://festival-planner-smoky-three.vercel.app
 ## Features
 - Month, week and day calendar
 - Add, edit and delete festival events
